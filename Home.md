@@ -17,4 +17,3 @@ Les actions précédées de l'icône ![Alt attribute text Here](attachments/tabl
 
 ## Changelog
 
-{blog-posts:labels=codjo-tokio-viewer|content=titles|}
