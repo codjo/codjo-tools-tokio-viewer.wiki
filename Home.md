@@ -6,7 +6,7 @@ L'IHM tokio viewer est dans la lib [[codjo-tokio|framework:agf-tokio]].
 
 #### Lancement
 
-Les actions précédées de l'icône ![Alt attribute text Here](wiki/attachments/table_refresh.png) permettent de lancer l'utilitaire.
+Les actions précédées de l'icône ![Alt attribute text Here](attachments/table_refresh.png) permettent de lancer l'utilitaire.
 <table>
 <tr>
 <td>
@@ -15,11 +15,11 @@ Les actions précédées de l'icône ![Alt attribute text Here](wiki/attachments
 </td>
 <td>
 * Dans le menu contextuel de l'éditeur de fichier.
-![Alt attribute text Here](wiki/attachments/tokioViewerFileEditor.JPG)
+![Alt attribute text Here](attachments/tokioViewerFileEditor.JPG)
 </td>
 <td>
 * Dans la barre d'actions.
-![Alt attribute text Here](wiki/attachments/tokioViewerActionBar.JPG)
+![Alt attribute text Here](attachments/tokioViewerActionBar.JPG)
 </td>
 </tr>
 </table>
